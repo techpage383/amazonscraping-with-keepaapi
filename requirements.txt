@@ -1,0 +1,4 @@
+keepa>=1.3.0
+python-dotenv>=1.0.0
+pyinstaller>=6.0.0
+auto-py-to-exe>=2.40.0
